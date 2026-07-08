@@ -6,6 +6,16 @@ button{
 .comp{
     text-align: center;
     background-color: aqua;
+    width: auto;
+    height: 180px;
+    border-radius: 80px;
+}
+.comp_in{
+    margin-left: 35px;
+    background-color: greenyellow;
+    width: 450px;
+    height: 180px;
+    border-radius: 80px;
 }
 
 input{
